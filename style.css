@@ -1,0 +1,57 @@
+body 
+{
+background-color: #ffc0ff ;
+background-image: url("https://i.pinimg.com/originals/19/89/44/198944ea9f57d70ea850fc868efbd4b6.jpg");
+background-repeat:repeat-y ;
+background-position: center top;
+}
+h1
+{
+    font-size: 24px;
+    color: rgb(0, 60, 255);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 200;
+    text-align: center;
+    text-decoration:underline ;
+}
+p
+{
+    font-size: 12px;
+}
+img
+{
+    width: 200px;
+}
+
+.title2
+{
+    font-size: 17px;
+    color: rgb(0, 98, 255);
+}
+#simpletext
+{
+    font-size: 7px;
+    color: rgb(140, 0, 255);
+}
+span
+{
+    display: inline;
+}
+div
+{
+    background-color: rgb(197, 197, 216);
+    height: 250px;
+    width: 200px;
+    color: black;
+    margin: 50px 50px 50px 30px;
+    padding:10px ;
+    border: 2px solid #ffc025;
+    border-radius:5px ;
+}
+button
+{
+    width: 170;
+    height: 40;
+    color: white;
+    background-color: black;
+}
